@@ -1,0 +1,1772 @@
+.scroll1-wrapper {
+  display: contents;
+}
+ 
+.scroll1-container {
+  width: 100%;
+  height: 8px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll2-wrapper {
+  display: contents;
+}
+ 
+.scroll2-container {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll3-wrapper {
+  display: contents;
+}
+ 
+.scroll3-container {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll4-wrapper {
+  display: contents;
+}
+ 
+.scroll4-container {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll5-wrapper {
+  display: contents;
+}
+ 
+.scroll5-container {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll6-wrapper {
+  display: contents;
+}
+ 
+.scroll6-container {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.scroll7-wrapper {
+  display: contents;
+}
+ 
+.scroll7-container {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+
+
+.footer-wrapper {
+  display: contents;
+}
+ 
+.footer-container1 {
+  display: contents;
+}
+ 
+.footer-thq-footer-elm {
+  height: 368px;
+}
+ 
+.footer-thq-footer-link-elm1 {
+  text-decoration: none;
+}
+ 
+.footer-thq-footer-link-elm2 {
+  text-decoration: none;
+}
+ 
+.footer-container2 {
+  display: none;
+}
+ 
+.footer-container3 {
+  display: contents;
+}
+
+.journal-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.journal-thq-navigation-toggle-icon-elm {
+  width: 28px;
+  height: 28px;
+}
+ 
+.journal-thq-navigation-link-elm1 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm2 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm3 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm4 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm5 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm6 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm7 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-link-elm8 {
+  text-decoration: none;
+}
+ 
+.journal-thq-navigation-close-icon-elm {
+  width: 28px;
+  height: 28px;
+}
+ 
+.journal-container2 {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.journal-thq-hero-section-elm {
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.journal-text116 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text117 {
+  color: #ffffff;
+}
+ 
+.journal-image10 {
+  width: 1044px;
+  object-fit: cover;
+}
+ 
+.journal-text118 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text122 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text123 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text124 {
+  text-align: left;
+}
+ 
+.journal-text127 {
+  text-align: left;
+}
+ 
+.journal-text130 {
+  text-align: left;
+}
+ 
+.journal-text133 {
+  text-align: left;
+}
+ 
+.journal-text136 {
+  text-align: left;
+}
+ 
+.journal-text139 {
+  text-align: left;
+}
+ 
+.journal-text142 {
+  text-align: left;
+}
+ 
+.journal-text145 {
+  text-align: left;
+}
+ 
+.journal-image11 {
+  width: 812px;
+  object-fit: cover;
+}
+ 
+.journal-text148 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text152 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text153 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text154 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text167 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text168 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text193 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text194 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image12 {
+  width: 805px;
+  object-fit: cover;
+}
+ 
+.journal-image13 {
+  width: 803px;
+  object-fit: cover;
+}
+ 
+.journal-text195 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image14 {
+  width: 1155px;
+  object-fit: cover;
+}
+ 
+.journal-image15 {
+  width: 1176px;
+  object-fit: cover;
+}
+ 
+.journal-image16 {
+  width: 1147px;
+  object-fit: cover;
+}
+ 
+.journal-text196 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text197 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text198 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text199 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text203 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text220 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text228 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text232 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text236 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text255 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text259 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text278 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text282 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text298 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text302 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text315 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text319 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text335 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text339 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text355 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text359 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text375 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text379 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text383 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text387 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text403 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text407 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text411 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text424 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text428 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text432 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text448 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text452 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image17 {
+  width: 974px;
+  object-fit: cover;
+}
+ 
+.journal-text456 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text460 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text474 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text478 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text479 {
+  text-decoration: underline;
+}
+ 
+.journal-text491 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text492 {
+  text-decoration: underline;
+}
+ 
+.journal-text493 {
+  text-decoration: underline;
+}
+ 
+.journal-text494 {
+  text-decoration: underline;
+}
+ 
+.journal-text496 {
+  text-decoration: underline;
+}
+ 
+.journal-text497 {
+  text-decoration: underline;
+}
+ 
+.journal-text499 {
+  text-decoration: underline;
+}
+ 
+.journal-text500 {
+  text-decoration: underline;
+}
+ 
+.journal-text502 {
+  text-decoration: underline;
+}
+ 
+.journal-text503 {
+  text-decoration: underline;
+}
+ 
+.journal-text507 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text508 {
+  text-decoration: underline;
+}
+ 
+.journal-text509 {
+  text-decoration: underline;
+}
+ 
+.journal-text510 {
+  text-decoration: underline;
+}
+ 
+.journal-text512 {
+  text-decoration: underline;
+}
+ 
+.journal-text513 {
+  text-decoration: underline;
+}
+ 
+.journal-text515 {
+  text-decoration: underline;
+}
+ 
+.journal-text516 {
+  text-decoration: underline;
+}
+ 
+.journal-text518 {
+  text-decoration: underline;
+}
+ 
+.journal-text519 {
+  text-decoration: underline;
+}
+ 
+.journal-text523 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text524 {
+  text-decoration: underline;
+}
+ 
+.journal-text525 {
+  text-decoration: underline;
+}
+ 
+.journal-text526 {
+  text-decoration: underline;
+}
+ 
+.journal-text528 {
+  text-decoration: underline;
+}
+ 
+.journal-text529 {
+  text-decoration: underline;
+}
+ 
+.journal-text531 {
+  text-decoration: underline;
+}
+ 
+.journal-text532 {
+  text-decoration: underline;
+}
+ 
+.journal-text534 {
+  text-decoration: underline;
+}
+ 
+.journal-text535 {
+  text-decoration: underline;
+}
+ 
+.journal-text539 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text540 {
+  text-decoration: underline;
+}
+ 
+.journal-text541 {
+  text-decoration: underline;
+}
+ 
+.journal-text542 {
+  text-decoration: underline;
+}
+ 
+.journal-text544 {
+  text-decoration: underline;
+}
+ 
+.journal-text545 {
+  text-decoration: underline;
+}
+ 
+.journal-text547 {
+  text-decoration: underline;
+}
+ 
+.journal-text548 {
+  text-decoration: underline;
+}
+ 
+.journal-text550 {
+  text-decoration: underline;
+}
+ 
+.journal-text551 {
+  text-decoration: underline;
+}
+ 
+.journal-text555 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text559 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text560 {
+  text-decoration: underline;
+}
+ 
+.journal-text561 {
+  text-decoration: underline;
+}
+ 
+.journal-text562 {
+  text-decoration: underline;
+}
+ 
+.journal-text564 {
+  text-decoration: underline;
+}
+ 
+.journal-text565 {
+  text-decoration: underline;
+}
+ 
+.journal-text567 {
+  text-decoration: underline;
+}
+ 
+.journal-text568 {
+  text-decoration: underline;
+}
+ 
+.journal-text570 {
+  text-decoration: underline;
+}
+ 
+.journal-text571 {
+  text-decoration: underline;
+}
+ 
+.journal-text573 {
+  text-decoration: underline;
+}
+ 
+.journal-text574 {
+  text-decoration: underline;
+}
+ 
+.journal-text578 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text579 {
+  text-decoration: underline;
+}
+ 
+.journal-text580 {
+  text-decoration: underline;
+}
+ 
+.journal-text581 {
+  text-decoration: underline;
+}
+ 
+.journal-text583 {
+  text-decoration: underline;
+}
+ 
+.journal-text584 {
+  text-decoration: underline;
+}
+ 
+.journal-text586 {
+  text-decoration: underline;
+}
+ 
+.journal-text587 {
+  text-decoration: underline;
+}
+ 
+.journal-text589 {
+  text-decoration: underline;
+}
+ 
+.journal-text590 {
+  text-decoration: underline;
+}
+ 
+.journal-text592 {
+  text-decoration: underline;
+}
+ 
+.journal-text593 {
+  text-decoration: underline;
+}
+ 
+.journal-text597 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text598 {
+  text-decoration: underline;
+}
+ 
+.journal-text599 {
+  text-decoration: underline;
+}
+ 
+.journal-text600 {
+  text-decoration: underline;
+}
+ 
+.journal-text602 {
+  text-decoration: underline;
+}
+ 
+.journal-text603 {
+  text-decoration: underline;
+}
+ 
+.journal-text605 {
+  text-decoration: underline;
+}
+ 
+.journal-text606 {
+  text-decoration: underline;
+}
+ 
+.journal-text608 {
+  text-decoration: underline;
+}
+ 
+.journal-text609 {
+  text-decoration: underline;
+}
+ 
+.journal-text611 {
+  text-decoration: underline;
+}
+ 
+.journal-text612 {
+  text-decoration: underline;
+}
+ 
+.journal-text616 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text617 {
+  text-decoration: underline;
+}
+ 
+.journal-text618 {
+  text-decoration: underline;
+}
+ 
+.journal-text619 {
+  text-decoration: underline;
+}
+ 
+.journal-text621 {
+  text-decoration: underline;
+}
+ 
+.journal-text622 {
+  text-decoration: underline;
+}
+ 
+.journal-text624 {
+  text-decoration: underline;
+}
+ 
+.journal-text625 {
+  text-decoration: underline;
+}
+ 
+.journal-text627 {
+  text-decoration: underline;
+}
+ 
+.journal-text628 {
+  text-decoration: underline;
+}
+ 
+.journal-text630 {
+  text-decoration: underline;
+}
+ 
+.journal-text631 {
+  text-decoration: underline;
+}
+ 
+.journal-text635 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text636 {
+  text-decoration: underline;
+}
+ 
+.journal-text637 {
+  text-decoration: underline;
+}
+ 
+.journal-text638 {
+  text-decoration: underline;
+}
+ 
+.journal-text640 {
+  text-decoration: underline;
+}
+ 
+.journal-text641 {
+  text-decoration: underline;
+}
+ 
+.journal-text643 {
+  text-decoration: underline;
+}
+ 
+.journal-text644 {
+  text-decoration: underline;
+}
+ 
+.journal-text646 {
+  text-decoration: underline;
+}
+ 
+.journal-text647 {
+  text-decoration: underline;
+}
+ 
+.journal-text649 {
+  text-decoration: underline;
+}
+ 
+.journal-text650 {
+  text-decoration: underline;
+}
+ 
+.journal-text652 {
+  text-decoration: underline;
+}
+ 
+.journal-text653 {
+  text-decoration: underline;
+}
+ 
+.journal-text655 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text659 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text663 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image18 {
+  width: 930px;
+  object-fit: cover;
+}
+ 
+.journal-text664 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image19 {
+  width: 964px;
+  object-fit: cover;
+}
+ 
+.journal-text665 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image20 {
+  width: 946px;
+  object-fit: cover;
+}
+ 
+.journal-text666 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text669 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image21 {
+  width: 942px;
+  object-fit: cover;
+}
+ 
+.journal-text672 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image22 {
+  width: 958px;
+  object-fit: cover;
+}
+ 
+.journal-text675 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image23 {
+  width: 976px;
+  object-fit: cover;
+}
+ 
+.journal-text676 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text680 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image24 {
+  width: 914px;
+  object-fit: cover;
+}
+ 
+.journal-text681 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image25 {
+  width: 1012px;
+  height: 62px;
+  object-fit: cover;
+}
+ 
+.journal-text682 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text686 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image26 {
+  width: 984px;
+  object-fit: cover;
+}
+ 
+.journal-text687 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image27 {
+  width: 1012px;
+  object-fit: cover;
+}
+ 
+.journal-text688 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image28 {
+  width: 1060px;
+  object-fit: cover;
+}
+ 
+.journal-text689 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image29 {
+  width: 952px;
+  object-fit: cover;
+}
+ 
+.journal-text693 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image30 {
+  width: 888px;
+  object-fit: cover;
+}
+ 
+.journal-image31 {
+  width: 892px;
+  object-fit: cover;
+}
+ 
+.journal-text697 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image32 {
+  width: 910px;
+  object-fit: cover;
+}
+ 
+.journal-text701 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image33 {
+  width: 1012px;
+  object-fit: cover;
+}
+ 
+.journal-text705 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text706 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text710 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text714 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image34 {
+  width: 1112px;
+  object-fit: cover;
+}
+ 
+.journal-text715 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image35 {
+  width: 1090px;
+  object-fit: cover;
+}
+ 
+.journal-text716 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text720 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text724 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image36 {
+  width: 1092px;
+  object-fit: cover;
+}
+ 
+.journal-text727 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image37 {
+  width: 1116px;
+  object-fit: cover;
+}
+ 
+.journal-image38 {
+  width: 1113px;
+  object-fit: cover;
+}
+ 
+.journal-text730 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image39 {
+  width: 1120px;
+  object-fit: cover;
+}
+ 
+.journal-text733 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text737 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image40 {
+  width: 1097px;
+  object-fit: cover;
+}
+ 
+.journal-text740 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image41 {
+  width: 1135px;
+  object-fit: cover;
+}
+ 
+.journal-text743 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image42 {
+  width: 1103px;
+  object-fit: cover;
+}
+ 
+.journal-text746 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text747 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text751 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image43 {
+  width: 1081px;
+  object-fit: cover;
+}
+ 
+.journal-text752 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image44 {
+  width: 1053px;
+  object-fit: cover;
+}
+ 
+.journal-text753 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text757 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image45 {
+  width: 1041px;
+  object-fit: cover;
+}
+ 
+.journal-text758 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image46 {
+  width: 1017px;
+  object-fit: cover;
+}
+ 
+.journal-text759 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text764 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text768 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text772 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text773 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image47 {
+  width: 1002px;
+  object-fit: cover;
+}
+ 
+.journal-image48 {
+  width: 1002px;
+  object-fit: cover;
+}
+ 
+.journal-image49 {
+  width: 1016px;
+  object-fit: cover;
+}
+ 
+.journal-text784 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image50 {
+  width: 1088px;
+  object-fit: cover;
+}
+ 
+.journal-text788 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text794 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text797 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text798 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image51 {
+  width: 1102px;
+  object-fit: cover;
+}
+ 
+.journal-text802 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text808 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text812 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image52 {
+  width: 1102px;
+  object-fit: cover;
+}
+ 
+.journal-text813 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text818 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text822 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image53 {
+  width: 1093px;
+  object-fit: cover;
+}
+ 
+.journal-image54 {
+  width: 1084px;
+  object-fit: cover;
+}
+ 
+.journal-text826 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text831 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text835 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image55 {
+  width: 1086px;
+  object-fit: cover;
+}
+ 
+.journal-text840 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text845 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text849 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image56 {
+  width: 888px;
+  object-fit: cover;
+}
+ 
+.journal-text854 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image57 {
+  width: 938px;
+  object-fit: cover;
+}
+ 
+.journal-image58 {
+  width: 956px;
+  object-fit: cover;
+}
+ 
+.journal-image59 {
+  width: 966px;
+  object-fit: cover;
+}
+ 
+.journal-text859 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text863 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image60 {
+  width: 1176px;
+  object-fit: cover;
+}
+ 
+.journal-text867 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text871 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image61 {
+  width: 1073px;
+  object-fit: cover;
+}
+ 
+.journal-text875 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text878 {
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+}
+ 
+.journal-text882 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text883 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-text886 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-image62 {
+  width: 1015px;
+  object-fit: cover;
+}
+ 
+.journal-text889 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image63 {
+  width: 1055px;
+  object-fit: cover;
+}
+ 
+.journal-text890 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text893 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image64 {
+  width: 1047px;
+  object-fit: cover;
+}
+ 
+.journal-text894 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text895 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image65 {
+  width: 1047px;
+  object-fit: cover;
+}
+ 
+.journal-text896 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image66 {
+  width: 983px;
+  object-fit: cover;
+}
+ 
+.journal-text897 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text898 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image67 {
+  width: 959px;
+  object-fit: cover;
+}
+ 
+.journal-text899 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text900 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image68 {
+  width: 925px;
+  object-fit: cover;
+}
+ 
+.journal-text901 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text902 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-image69 {
+  width: 930px;
+  object-fit: cover;
+}
+ 
+.journal-text903 {
+  color: rgb(255, 255, 255);
+}
+ 
+.journal-text904 {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+}
+ 
+.journal-thq-features-section-elm {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.journal-container3 {
+  display: none;
+}
+ 
+.journal-container4 {
+  display: contents;
+}
+ 
+.journal-container5 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.journal-icon3 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.journal-text913 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+ 
+@media(max-width: 991px) {
+  .journal-text116 {
+    text-decoration: underline;
+  }
+  .journal-image10 {
+    width: 990px;
+    height: 553px;
+  }
+  .journal-text124 {
+    text-align: left;
+  }
+  .journal-text125 {
+    text-align: left;
+  }
+  .journal-text126 {
+    text-align: left;
+  }
+  .journal-text127 {
+    text-align: left;
+  }
+  .journal-text128 {
+    text-align: left;
+  }
+  .journal-text129 {
+    text-align: left;
+  }
+  .journal-text130 {
+    text-align: left;
+  }
+  .journal-text131 {
+    text-align: left;
+  }
+  .journal-text132 {
+    text-align: left;
+  }
+  .journal-text133 {
+    text-align: left;
+  }
+  .journal-text134 {
+    text-align: left;
+  }
+  .journal-text135 {
+    text-align: left;
+  }
+  .journal-text136 {
+    text-align: left;
+  }
+  .journal-text137 {
+    text-align: left;
+  }
+  .journal-text138 {
+    text-align: left;
+  }
+  .journal-text139 {
+    text-align: left;
+  }
+  .journal-text140 {
+    text-align: left;
+  }
+  .journal-text141 {
+    text-align: left;
+  }
+  .journal-text142 {
+    text-align: left;
+  }
+  .journal-text143 {
+    text-align: left;
+  }
+  .journal-text144 {
+    text-align: left;
+  }
+  .journal-text145 {
+    text-align: left;
+  }
+  .journal-image14 {
+    width: auto;
+    height: auto;
+  }
+  .journal-image15 {
+    width: 990px;
+  }
+  .journal-image16 {
+    width: 990px;
+  }
+  .journal-text199 {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+  }
+  .journal-text203 {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+  }
+  .journal-text220 {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+  }
+  .journal-text228 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text232 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text255 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text278 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text298 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text315 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text335 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text355 {
+    color: rgb(255, 255, 255);
+    padding-bottom: 0px;
+  }
+  .journal-text375 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text379 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text403 {
+    color: rgb(255, 255, 255);
+  }
+  .journal-text424 {
+    color: rgb(255, 255, 255);
+  }
+}

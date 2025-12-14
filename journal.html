@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Journal - Operating Systems</title>
+    <meta property="og:title" content="Journal - Operating Systems" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Roboto;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: 0.02em;
+        line-height: 1.6;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./journal.css" rel="stylesheet" />
+
+      <div class="journal-container1">
+        <nav aria-label="Main Navigation" class="navigation-container">
+          <div class="navigation-wrapper">
+            <a href="index.html">
+              <div aria-label="WeekWeaver Homepage" class="navigation-logo">
+                <span class="section-title">Operating Systems</span>
+              </div>
+            </a>
+            <button
+              id="navigationToggle"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              class="navigation-toggle"
+            >
+              <svg
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+                height="24"
+                viewBox="0 0 24 24"
+                class="journal-thq-navigation-toggle-icon-elm"
+              >
+                <path
+                  d="M4 5h16M4 12h16M4 19h16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <div class="navigation-links">
+              <a href="index.html">
+                <div class="journal-thq-navigation-link-elm1 navigation-link">
+                  <span>Home</span>
+                </div>
+              </a>
+              <a href="#scroll1">
+                <div class="journal-thq-navigation-link-elm2 navigation-link">
+                  <span>Week 1</span>
+                </div>
+              </a>
+              <a href="#scroll2">
+                <div class="journal-thq-navigation-link-elm3 navigation-link">
+                  <span>Week 2</span>
+                </div>
+              </a>
+              <a href="#scroll3">
+                <div class="journal-thq-navigation-link-elm4 navigation-link">
+                  <span>Week 3</span>
+                </div>
+              </a>
+              <a href="#scroll4">
+                <div class="journal-thq-navigation-link-elm5 navigation-link">
+                  <span>Week 4</span>
+                </div>
+              </a>
+              <a href="#scroll5">
+                <div class="journal-thq-navigation-link-elm6 navigation-link">
+                  <span>Week 5</span>
+                </div>
+              </a>
+              <a href="#scroll6">
+                <div class="journal-thq-navigation-link-elm7 navigation-link">
+                  <span>Week 6</span>
+                </div>
+              </a>
+              <a href="#scroll7">
+                <div class="journal-thq-navigation-link-elm8 navigation-link">
+                  <span>Week 7</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div id="navigationOverlay" class="navigation-mobile-overlay">
+            <div class="navigation-mobile-header">
+              <a href="index.html">
+                <div
+                  aria-label="WeekWeaver Homepage"
+                  class="navigation-mobile-logo"
+                >
+                  <span class="section-title">WeekWeaver</span>
+                </div>
+              </a>
+              <button
+                id="navigationClose"
+                aria-label="Close navigation menu"
+                class="navigation-mobile-close"
+              >
+                <svg
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  class="journal-thq-navigation-close-icon-elm"
+                >
+                  <path
+                    d="M18 6L6 18M6 6l12 12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="navigation-mobile-content">
+              <a href="index.html">
+                <div class="navigation-mobile-link"><span>Overview</span></div>
+              </a>
+              <a href="#week1">
+                <div class="navigation-mobile-link"><span>Week 1</span></div>
+              </a>
+              <a href="#week2">
+                <div class="navigation-mobile-link"><span>Week 2</span></div>
+              </a>
+              <a href="#week3">
+                <div class="navigation-mobile-link"><span>Week 3</span></div>
+              </a>
+              <a href="#week4">
+                <div class="navigation-mobile-link"><span>Week 4</span></div>
+              </a>
+              <a href="#week5">
+                <div class="navigation-mobile-link"><span>Week 5</span></div>
+              </a>
+              <a href="#week6">
+                <div class="navigation-mobile-link"><span>Week 6</span></div>
+              </a>
+              <a href="#week7">
+                <div class="navigation-mobile-link"><span>Week 7</span></div>
+              </a>
+            </div>
+          </div>
+        </nav>
+        <div class="journal-container2">
+          <scroll1-wrapper
+            class="scroll1-wrapper"
+            rootclassname="scroll1undefined"
+          >
+            <!--Scroll1 component-->
+            <div
+              id="scroll1"
+              class="scroll1-container scroll1root-class-name"
+            ></div>
+          </scroll1-wrapper>
+          <section class="journal-thq-hero-section-elm hero-section">
+            <h1 class="journal-text116">Week 1</h1>
+            <h1 class="journal-text117">System Architecture Diagram</h1>
+            <img
+              alt="image"
+              src="public/diagram-1100w.png"
+              class="journal-image10"
+            />
+            <span class="journal-text118">
+              <span>
+                This is the system architecture diagram I have created. Here I
+                have a workstation virtual machine running ubuntu desktop that
+                has an SSH client, a static IP address and will run
+                monitor-server.sh script. The workstation will connect to the
+                server virtual machine running ubuntu server via SSH (port 22)
+                for remote administration as the server will be headless. The
+                server will have SSH enabled, UFW Rules to control network
+                traffic, AppArmor for access control, Fail2ban for security, the
+                server will perform active logging and auditing and will have a
+                static ip address. Both the server and the workstation will be
+                connected to a Host-Only network for SSH administration in
+                VirtualBox and both will have internet connection for security
+                updates.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h1 class="journal-text122">
+              Distribution Selection Justification
+            </h1>
+            <span class="journal-text123">
+              <span class="journal-text124">
+                Chosen Distribution: Ubuntu Server 22.04 LTS
+              </span>
+              <br class="journal-text125" />
+              <br class="journal-text126" />
+              <span class="journal-text127">Why?</span>
+              <br class="journal-text128" />
+              <br class="journal-text129" />
+              <span class="journal-text130">Long-Term Support</span>
+              <br class="journal-text131" />
+              <br class="journal-text132" />
+              <span class="journal-text133">
+                Large package repository (APT)
+              </span>
+              <br class="journal-text134" />
+              <br class="journal-text135" />
+              <span class="journal-text136">
+                Strong community support with extensive documentation
+              </span>
+              <br class="journal-text137" />
+              <br class="journal-text138" />
+              <span class="journal-text139">
+                Good security tooling (AppArmor, UFW firewall,
+                unattended-upgrades)
+              </span>
+              <br class="journal-text140" />
+              <br class="journal-text141" />
+              <span class="journal-text142">
+                Easy SSH and network setup on VirtualBox
+              </span>
+              <br class="journal-text143" />
+              <br class="journal-text144" />
+              <span class="journal-text145">
+                Optimised for headless server environments
+              </span>
+              <br />
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/untitled%20diagram.drawio-1500h.png"
+              class="journal-image11"
+            />
+            <span class="journal-text148">
+              <span>
+                Ubuntu server&nbsp;provides the best balance between&nbsp;ease
+                of use, industry relevance, wide package support
+                and&nbsp;built-in security mechanisms.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h1 class="journal-text152">Workstation Selection Justification</h1>
+            <span class="journal-text153">Ubuntu Desktop VM in VirtualBox</span>
+            <span class="journal-text154">
+              <span>Why?</span>
+              <br />
+              <br />
+              <span>
+                Provides a controlled environment separate from the host system
+              </span>
+              <br />
+              <br />
+              <span>
+                Supports SSH client, monitoring scripts, and network tools
+              </span>
+              <br />
+              <br />
+              <span>
+                VirtualBox gives full control of networking modes (NAT,
+                Host-Only)
+              </span>
+              <br />
+              <br />
+            </span>
+            <h1 class="journal-text167">Network Configuration Documentation</h1>
+            <span class="journal-text168">
+              <span>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                &nbsp; &nbsp; &nbsp; Server VM
+              </span>
+              <br />
+              <br />
+              <span>Adapter 1 (NAT) → Internet access for package updates</span>
+              <br />
+              <br />
+              <span>
+                Adapter 2 (Host-Only Adapter) → Communication with the
+                workstation
+              </span>
+              <br />
+              <br />
+              <span>Server static IP:&nbsp;192.168.56.10</span>
+              <br />
+              <br />
+              <span>
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                Workstation VM
+              </span>
+              <br />
+              <br />
+              <span>Adapter 1 (NAT) → Internet access</span>
+              <br />
+              <br />
+              <span>
+                Adapter 2 (Host-Only Adapter) → Communication with server
+              </span>
+              <br />
+              <br />
+              <span>Workstation static IP:&nbsp;192.168.56.11</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text193">Why Host-Only for SSH?</span>
+            <span class="journal-text194">
+              Ensures SSH is accessible only to the workstation
+            </span>
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-12%20181252-1500h.png"
+              class="journal-image12"
+            />
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-12%20181239-1500h.png"
+              class="journal-image13"
+            />
+            <h1 class="journal-text195">CLI System Specification Commands</h1>
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-12%20205614-1200w.png"
+              class="journal-image14"
+            />
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-12%20205708-1500h.png"
+              class="journal-image15"
+            />
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-12%20210636-1500h.png"
+              class="journal-image16"
+            />
+            <span class="journal-text196">
+              The latest version of Ubuntu displays no LSB modules are available
+              when using lsb_release
+            </span>
+            <scroll2-wrapper
+              class="scroll2-wrapper"
+              rootclassname="scroll2undefined"
+            >
+              <!--Scroll2 component-->
+              <div
+                id="scroll2"
+                class="scroll2-container scroll2root-class-name"
+              ></div>
+            </scroll2-wrapper>
+            <h1 class="journal-text197">Week 2</h1>
+            <h1 class="journal-text198">Performance Testing Plan</h1>
+            <span class="journal-text199">
+              <span>Performance Monitoring Tools to be used</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text203">
+              <span>top / htop -&nbsp;Real-time CPU/RAM monitoring</span>
+              <br />
+              <span>
+                vmstat -&nbsp;CPU, memory, system performance statistics
+              </span>
+              <br />
+              <span>iostat -&nbsp;Disk I/O analysis</span>
+              <br />
+              <span>
+                iftop or nload -&nbsp;Network throughput,&nbsp;Workstation&nbsp;
+              </span>
+              <br />
+              <span>ping / iperf3 -&nbsp;Latency &amp; throughput testing</span>
+              <br />
+              <span>journalctl -&nbsp;System logs</span>
+              <br />
+              <span>
+                Custom monitor-server.sh script -&nbsp;Automated periodic
+                sampling
+              </span>
+              <br />
+              <span>&nbsp;</span>
+              <br />
+            </span>
+            <span class="journal-text220">
+              <span>
+                All monitoring will be performed remotely through SSH.
+              </span>
+              <br />
+              <span>
+                The workstation VM will initiate performance monitoring sessions
+                using tools like top, vmstat, iostat, and network tools such as
+                ping and iperf3.
+              </span>
+              <br />
+              <br />
+              <span>
+                Performance testing will compare baseline, workload, and
+                peak-load scenarios. Metrics collected remotely via SSH will
+                include CPU, memory, disk I/O, and network throughput to
+                identify bottlenecks and evaluate optimisation effectiveness.
+              </span>
+              <br />
+            </span>
+            <h1 class="journal-text228">
+              <span>Security Configuration Checklist</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text232">
+              <span>SSH Hardening&nbsp;</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text236">
+              <span>Disable password authentication</span>
+              <br />
+              <br />
+              <span>Enable key-based authentication</span>
+              <br />
+              <br />
+              <span>Disable root login</span>
+              <br />
+              <br />
+              <span>Change default SSH port</span>
+              <br />
+              <br />
+              <span>Restrict SSH to one workstation IP using firewall</span>
+              <br />
+              <br />
+              <span>Configure SSH idle timeout</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text255">
+              <span>Firewall Configuration (UFW)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text259">
+              <span>Deny all incoming traffic by default</span>
+              <br />
+              <br />
+              <span>Allow outgoing traffic</span>
+              <br />
+              <br />
+              <span>Allow SSH only from workstation IP</span>
+              <br />
+              <br />
+              <span>Deny all other SSH sources</span>
+              <br />
+              <br />
+              <span>Document full UFW ruleset</span>
+              <br />
+              <br />
+              <span>Enable firewall permanently</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text278">
+              <span>Mandatory Access Control (MAC)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text282">
+              <span>AppArmor profiles active</span>
+              <br />
+              <br />
+              <span>
+                Confirm profile status for key services (e.g., SSH, systemd)
+              </span>
+              <br />
+              <br />
+              <span>Ability to review logs with aa-status and journalctl</span>
+              <br />
+              <br />
+              <span>Document enforcing vs. complain mode</span>
+              <br />
+              <br />
+              <span>Demonstrate how violations are logged</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text298">
+              <span>Automatic Updates</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text302">
+              <span>Enable unattended-upgrades</span>
+              <br />
+              <br />
+              <span>Configure automatic security patches</span>
+              <br />
+              <br />
+              <span>Verify logs at /var/log/unattended-upgrades/</span>
+              <br />
+              <br />
+              <span>Configure reboot-required notifications</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text315">
+              <span>User Privilege Management</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text319">
+              <span>Create a non-root admin user</span>
+              <br />
+              <br />
+              <span>Add user to sudo group</span>
+              <br />
+              <br />
+              <span>Disable root login</span>
+              <br />
+              <br />
+              <span>Apply least-privilege principles</span>
+              <br />
+              <br />
+              <span>Enforce secure file permissions (chmod, chown)</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text335">
+              <span>Network Security</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text339">
+              <span>Confirm only essential ports open</span>
+              <br />
+              <br />
+              <span>Network segmentation (host-only network for SSH)</span>
+              <br />
+              <br />
+              <span>Internet access only for update repositories</span>
+              <br />
+              <br />
+              <span>Disable unused network services</span>
+              <br />
+              <br />
+              <span>Test open ports using nmap</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text355">
+              <span>Intrusion Detection</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text359">
+              <span>Install and configure Fail2ban</span>
+              <br />
+              <br />
+              <span>Monitor /var/log/auth.log</span>
+              <br />
+              <br />
+              <span>Create custom jail if necessary</span>
+              <br />
+              <br />
+              <span>Test banned IP behaviour</span>
+              <br />
+              <br />
+              <span>Document Fail2ban status and logs</span>
+              <br />
+              <br />
+            </span>
+            <h1 class="journal-text375">
+              <span>Threat Model</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text379">
+              <span>Brute-Force SSH Attack</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text383">
+              <span>
+                Attackers attempt thousands of password guesses to gain remote
+                access.
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text387">
+              <span>Disable password authentication</span>
+              <br />
+              <br />
+              <span>Use key-based authentication</span>
+              <br />
+              <br />
+              <span>Restrict SSH to workstation IP</span>
+              <br />
+              <br />
+              <span>Enable Fail2ban jail for SSH</span>
+              <br />
+              <br />
+              <span>Disable root login</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text403">
+              <span>Misconfigured Services / Open Ports</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text407">
+              <span>
+                Unnecessary services increase attack surface (e.g., open HTTP,
+                FTP, SMB).
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text411">
+              <span>UFW deny incoming by default</span>
+              <br />
+              <br />
+              <span>Allow only SSH from workstation</span>
+              <br />
+              <br />
+              <span>Audit services weekly using systemctl, ss -tulnp</span>
+              <br />
+              <br />
+              <span>Use nmap from workstation to verify exposed ports</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text424">
+              <span>Privilege Escalation via Weak User Permissions</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text428">
+              <span>
+                Improper permissions could allow a normal user to escalate
+                privileges.
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text432">
+              <span>Least privilege model</span>
+              <br />
+              <br />
+              <span>Strong file permissions</span>
+              <br />
+              <br />
+              <span>AppArmor confinement</span>
+              <br />
+              <br />
+              <span>Disable root login</span>
+              <br />
+              <br />
+              <span>
+                Regular log reviews using journalctl and /var/log/auth.log
+              </span>
+              <br />
+              <br />
+            </span>
+            <scroll3-wrapper
+              class="scroll3-wrapper"
+              rootclassname="scroll3undefined"
+            >
+              <!--Scroll3 component-->
+              <div
+                id="scroll3"
+                class="scroll3-container scroll3root-class-name"
+              ></div>
+            </scroll3-wrapper>
+            <h1 class="journal-text448">
+              <span>Week 3</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text452">
+              <span>Application Selection Matrix</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/untitled%20diagram.drawio%20(1)%20(1)-1500h.png"
+              class="journal-image17"
+            />
+            <h2 class="journal-text456">
+              <span>Installation Documentation (SSH commands)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text460">
+              <span>Update package list -&nbsp;sudo apt update</span>
+              <br />
+              <span>
+                Install stress-ng (CPU &amp; memory) -&nbsp;sudo apt install
+                stress-ng -y
+              </span>
+              <br />
+              <span>
+                Install fio (disk I/O testing) -&nbsp;sudo apt install fio -y
+              </span>
+              <br />
+              <span>
+                Install iperf3 (network testing) -&nbsp;sudo apt install iperf3
+                -y
+              </span>
+              <br />
+              <span>
+                Install nginx (server workload) -&nbsp;sudo apt install nginx -y
+              </span>
+              <br />
+              <span>
+                (Confirm service is running -&nbsp;systemctl status nginx)
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text474">
+              <span>Expected Resource Profiles</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text478">
+              <span class="journal-text479">
+                CPU-Intensive Workload — stress-ng
+              </span>
+              <br />
+              <br />
+              <span>Will spike CPU to near 100% on all cores</span>
+              <br />
+              <br />
+              <span>Load average will increase significantly</span>
+              <br />
+              <br />
+              <span>Minimal RAM, disk, or network usage</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text491">
+              <span class="journal-text492">
+                RAM-Intensive Workload — stress-ng (vm workers)
+              </span>
+              <br class="journal-text493" />
+              <br class="journal-text494" />
+              <span>Will allocate large memory blocks</span>
+              <br class="journal-text496" />
+              <br class="journal-text497" />
+              <span>Expect increased swapping if RAM is exceeded</span>
+              <br class="journal-text499" />
+              <br class="journal-text500" />
+              <span>CPU usage moderate</span>
+              <br class="journal-text502" />
+              <br class="journal-text503" />
+              <span>No disk I/O unless swap is used</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text507">
+              <span class="journal-text508">
+                Disk I/O-Intensive Workload — fio
+              </span>
+              <br class="journal-text509" />
+              <br class="journal-text510" />
+              <span>Heavy read/write operations</span>
+              <br class="journal-text512" />
+              <br class="journal-text513" />
+              <span>Expect increased disk utilisation</span>
+              <br class="journal-text515" />
+              <br class="journal-text516" />
+              <span>I/O latency will fluctuate under load</span>
+              <br class="journal-text518" />
+              <br class="journal-text519" />
+              <span>Minimal CPU usage</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text523">
+              <span class="journal-text524">
+                Network-Intensive Workload — iperf3
+              </span>
+              <br class="journal-text525" />
+              <br class="journal-text526" />
+              <span>High bandwidth consumption</span>
+              <br class="journal-text528" />
+              <br class="journal-text529" />
+              <span>Expect saturation of host-only adapter</span>
+              <br class="journal-text531" />
+              <br class="journal-text532" />
+              <span>Useful for latency and throughput measurement</span>
+              <br class="journal-text534" />
+              <br class="journal-text535" />
+              <span>Minimal CPU and disk usage</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text539">
+              <span class="journal-text540">Server Application — nginx</span>
+              <br class="journal-text541" />
+              <br class="journal-text542" />
+              <span>Low resource usage when idle</span>
+              <br class="journal-text544" />
+              <br class="journal-text545" />
+              <span>Under load, CPU and RAM increase proportionally</span>
+              <br class="journal-text547" />
+              <br class="journal-text548" />
+              <span>
+                Useful for observing network → process → filesystem path
+              </span>
+              <br class="journal-text550" />
+              <br class="journal-text551" />
+              <span>Allows testing HTTP latency</span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text555">
+              <span>Monitoring Strategy</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text559">
+              <span class="journal-text560">
+                CPU-Intensive Testing (stress-ng)
+              </span>
+              <br class="journal-text561" />
+              <br class="journal-text562" />
+              <span>Monitor using:</span>
+              <br class="journal-text564" />
+              <br class="journal-text565" />
+              <span>top or htop - CPU utilisation</span>
+              <br class="journal-text567" />
+              <br class="journal-text568" />
+              <span>mpstat - per-core usage</span>
+              <br class="journal-text570" />
+              <br class="journal-text571" />
+              <span>vmstat - run queue and system load</span>
+              <br class="journal-text573" />
+              <br class="journal-text574" />
+              <span>journalctl - kernel messages during high load</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text578">
+              <span class="journal-text579">
+                RAM-Intensive Testing (stress-ng --vm)
+              </span>
+              <br class="journal-text580" />
+              <br class="journal-text581" />
+              <span>Monitor using:</span>
+              <br class="journal-text583" />
+              <br class="journal-text584" />
+              <span>free -h - RAM allocation</span>
+              <br class="journal-text586" />
+              <br class="journal-text587" />
+              <span>vmstat - memory pressure, swapping</span>
+              <br class="journal-text589" />
+              <br class="journal-text590" />
+              <span>dmesg - OOM (Out Of Memory) warnings</span>
+              <br class="journal-text592" />
+              <br class="journal-text593" />
+              <span>top - process-specific memory usage</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text597">
+              <span class="journal-text598">Disk I/O Testing (fio)</span>
+              <br class="journal-text599" />
+              <br class="journal-text600" />
+              <span>Monitor using:</span>
+              <br class="journal-text602" />
+              <br class="journal-text603" />
+              <span>iostat - disk utilisation, IOPS</span>
+              <br class="journal-text605" />
+              <br class="journal-text606" />
+              <span>iotop (optional) - real-time I/O usage</span>
+              <br class="journal-text608" />
+              <br class="journal-text609" />
+              <span>vmstat -d - disk events</span>
+              <br class="journal-text611" />
+              <br class="journal-text612" />
+              <span>df -h - free storage</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text616">
+              <span class="journal-text617">Network Testing (iperf3)</span>
+              <br class="journal-text618" />
+              <br class="journal-text619" />
+              <span>Monitor using:</span>
+              <br class="journal-text621" />
+              <br class="journal-text622" />
+              <span>iftop or nload - live traffic</span>
+              <br class="journal-text624" />
+              <br class="journal-text625" />
+              <span>ping - latency</span>
+              <br class="journal-text627" />
+              <br class="journal-text628" />
+              <span>ss -tulnp - open sockets</span>
+              <br class="journal-text630" />
+              <br class="journal-text631" />
+              <span>dmesg - network interface logs</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text635">
+              <span class="journal-text636">Server Workload (nginx)</span>
+              <br class="journal-text637" />
+              <br class="journal-text638" />
+              <span>Monitor using:</span>
+              <br class="journal-text640" />
+              <br class="journal-text641" />
+              <span>systemctl status nginx - service health</span>
+              <br class="journal-text643" />
+              <br class="journal-text644" />
+              <span>top - worker processes</span>
+              <br class="journal-text646" />
+              <br class="journal-text647" />
+              <span>ss -tuln - listening ports</span>
+              <br class="journal-text649" />
+              <br class="journal-text650" />
+              <span>ab or wrk (from workstation) - HTTP load testing</span>
+              <br class="journal-text652" />
+              <br class="journal-text653" />
+              <span>journalctl -u nginx - server logs</span>
+            </span>
+            <scroll4-wrapper
+              class="scroll4-wrapper"
+              rootclassname="scroll4undefined"
+            >
+              <!--Scroll4 component-->
+              <div
+                id="scroll4"
+                class="scroll4-container scroll4root-class-name"
+              ></div>
+            </scroll4-wrapper>
+            <h1 class="journal-text655">
+              <span>Week 4</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text659">
+              <span>Configure SSH with Key-Based Authentication</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text663">
+              Here I have generated a ssh key on the workstation
+            </span>
+            <img
+              alt="image"
+              src="public/keygen-1500h.png"
+              class="journal-image18"
+            />
+            <span class="journal-text664">
+              After that I have copied this key to the server
+            </span>
+            <img
+              alt="image"
+              src="public/add%20key-1500h.png"
+              class="journal-image19"
+            />
+            <span class="journal-text665">
+              I was able to successfully login to the server
+            </span>
+            <img
+              alt="image"
+              src="public/successful%20login-1500h.png"
+              class="journal-image20"
+            />
+            <span class="journal-text666">
+              <span>
+                Next, to make sure the system is secure. I have disabled root
+                login and password authentication
+              </span>
+              <br />
+            </span>
+            <span class="journal-text669">
+              <span>this is sshd_config before changes</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/sshd%20before%20change-1500h.png"
+              class="journal-image21"
+            />
+            <span class="journal-text672">
+              <span>this is sshd_config after changes</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/sshd%20after%20change-1500h.png"
+              class="journal-image22"
+            />
+            <span class="journal-text675">
+              lastly I have restarted SSH to apply changes
+            </span>
+            <img
+              alt="image"
+              src="public/restart%20ssh-1500h.png"
+              class="journal-image23"
+            />
+            <h2 class="journal-text676">
+              <span>Firewall Configuration (UFW)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text680">
+              Here I have set the default policies for the firewall
+            </span>
+            <img
+              alt="image"
+              src="public/firewall%20rules-1500h.png"
+              class="journal-image24"
+            />
+            <span class="journal-text681">
+              Here I have set the rule to allow SSH only from the workstation
+            </span>
+            <img
+              alt="image"
+              src="public/allow%20ssh%20only%20from%20workstation-200h.png"
+              class="journal-image25"
+            />
+            <h2 class="journal-text682">
+              <span>User &amp; Privilege Management</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text686">
+              Here I have created a non root administrative user
+            </span>
+            <img
+              alt="image"
+              src="public/add%20non%20root%20admin-1500h.png"
+              class="journal-image26"
+            />
+            <span class="journal-text687">
+              If in future we need to grant this user sudo priveleges we can
+              perform this command
+            </span>
+            <img
+              alt="image"
+              src="public/grant%20sudo-1500h.png"
+              class="journal-image27"
+            />
+            <span class="journal-text688">
+              Now we can see that the non root administrative user has been
+              granted root access
+            </span>
+            <img
+              alt="image"
+              src="public/has%20root%20access-1500h.png"
+              class="journal-image28"
+            />
+            <h2 class="journal-text689">
+              <span>SSH Access Evidence</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/successful%20login-1500h.png"
+              class="journal-image29"
+            />
+            <h2 class="journal-text693">
+              <span>Configuration Files (Before &amp; After)</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/sshd%20before%20change-1500h.png"
+              class="journal-image30"
+            />
+            <img
+              alt="image"
+              src="public/sshd%20after%20change-1500h.png"
+              class="journal-image31"
+            />
+            <h2 class="journal-text697">
+              <span>Firewall Documentation showing complete ruleset</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/ufw%20rules-1500h.png"
+              class="journal-image32"
+            />
+            <h2 class="journal-text701">
+              <span>
+                Remote Administration Evidence demonstrating commands executed
+                via SSH
+              </span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/grant%20sudo-1500h.png"
+              class="journal-image33"
+            />
+            <span class="journal-text705">
+              All commands in the week 4 screenshots have been executed via SSH
+            </span>
+            <scroll5-wrapper
+              class="scroll5-wrapper"
+              rootclassname="scroll5undefined"
+            >
+              <!--Scroll5 component-->
+              <div
+                id="scroll5"
+                class="scroll5-container scroll5root-class-name"
+              ></div>
+            </scroll5-wrapper>
+            <h1 class="journal-text706">
+              <span>Week 5</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text710">
+              <span>Verify AppArmor is active (Server via SSH)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text714">
+              Here we can see that AppArmor is pre-installed and already running
+              by default
+            </span>
+            <img
+              alt="image"
+              src="public/apparmor-1500h.png"
+              class="journal-image34"
+            />
+            <span class="journal-text715">
+              Here we can see all enforced profiles (24 in total)
+            </span>
+            <img
+              alt="image"
+              src="public/status-1500h.png"
+              class="journal-image35"
+            />
+            <span class="journal-text716">
+              <span>
+                AppArmor enforces MAC by restricting program capabilities
+                limiting damage if a service is compromised.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text720">
+              <span>Automatic Security Updates</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text724">
+              <span>
+                Here I made sure that unattended-upgrades is installed on my
+                system
+              </span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/unnatended%20upgrades-1500h.png"
+              class="journal-image36"
+            />
+            <span class="journal-text727">
+              <span>
+                This is the configuration for unattended upgrades where we allow
+                automatic downloads and installs
+              </span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/config%20unnatended%20upgrades1-1500h.png"
+              class="journal-image37"
+            />
+            <img
+              alt="image"
+              src="public/config%20unnatended%20upgrades-1500h.png"
+              class="journal-image38"
+            />
+            <span class="journal-text730">
+              <span>Here we can verify the configuration</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/verifu%20unatteded%20upgrades-1500h.png"
+              class="journal-image39"
+            />
+            <h2 class="journal-text733">
+              <span>Intrusion Detection: Fail2Ban</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text737">
+              <span>Here I am installing Fail2Ban to my system</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/install%20fail2ban-1500h.png"
+              class="journal-image40"
+            />
+            <span class="journal-text740">
+              <span>Next I am enabling and starting Fail2Ban</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/enable%20and%20starts%20fail2ban-1500h.png"
+              class="journal-image41"
+            />
+            <span class="journal-text743">
+              <span>Here I am checking its status and the SSH jail</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/ssh%20jail%20active-1500h.png"
+              class="journal-image42"
+            />
+            <span class="journal-text746">
+              Fail2Ban monitors logs and dynamically blocks IP addresses showing
+              brute-force behaviour, reducing the attack surface of SSH
+              services.
+            </span>
+            <h2 class="journal-text747">
+              <span>Security Baseline Verification Script (SERVER)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text751">
+              This is my script that reads the status of passwordauthetication
+              from sshd_config, firewall status, apparmor status, unattended
+              upgrades status and fail2ban status and outputs the results
+            </span>
+            <img
+              alt="image"
+              src="public/security%20baseline%20script-1500h.png"
+              class="journal-image43"
+            />
+            <span class="journal-text752">
+              Here I make my script executable and run it to see my results
+            </span>
+            <img
+              alt="image"
+              src="public/make%20executable%20and%20run-1500h.png"
+              class="journal-image44"
+            />
+            <h2 class="journal-text753">
+              <span>Remote Monitoring Script (WORKSTATION)</span>
+              <br />
+              <br />
+            </h2>
+            <span class="journal-text757">
+              This is my script that firstly connect to the server from the
+              workstation via SSH and then performs the following commands on
+              the server and gives me the results
+            </span>
+            <img
+              alt="image"
+              src="public/monitor%20server%20script-1500h.png"
+              class="journal-image45"
+            />
+            <span class="journal-text758">
+              Here I make this script executable and run it, the script
+              successfully connects via SSH and reads me all necessary info
+            </span>
+            <img
+              alt="image"
+              src="public/make%20executable%20and%20run%20monitor-1500h.png"
+              class="journal-image46"
+            />
+            <span class="journal-text759">
+              <br />
+              <span>As a little reflection for this week...</span>
+              <br />
+              <span>
+                I have learned how to make a system have strong defence to be
+                reliable and secure&nbsp;by combining multiple security
+                controls. AppArmor provides mandatory access control to limit
+                process capabilities, Fail2Ban adds intrusion detection, and
+                automation scripts ensure consistent security verification and
+                monitoring.
+              </span>
+            </span>
+            <scroll6-wrapper
+              class="scroll6-wrapper"
+              rootclassname="scroll6undefined"
+            >
+              <!--Scroll6 component-->
+              <div
+                id="scroll6"
+                class="scroll6-container scroll6root-class-name"
+              ></div>
+            </scroll6-wrapper>
+            <h1 class="journal-text764">
+              <span>Week 6</span>
+              <br />
+              <br />
+            </h1>
+            <span class="journal-text768">
+              <span>
+                In this week I conducted performance testing remotely via SSH to
+                see the operating system's behaviour under baseline and workload
+                conditions. I collected CPU, memory, disk I/O, and network
+                metrics and analysed them to identify bottlenecks and assess
+                optimisation effectiveness.
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text772">Baseline:</span>
+            <span class="journal-text773">
+              <span>uptime (load average)&nbsp; -&nbsp; 0.07, 0.03, 0.00</span>
+              <br />
+              <span>
+                free -h&nbsp; -&nbsp; &nbsp;used: 324Mi, free: 2.8Gi, swap: 0B
+              </span>
+              <br />
+              <span>df -h&nbsp; -&nbsp; 15%</span>
+              <br />
+              <span>iostat -x 1 3&nbsp; -&nbsp; %system 0.94</span>
+              <br />
+              <span>ping -c 10&nbsp; &nbsp;-&nbsp; 1.105 ms</span>
+              <br />
+            </span>
+            <img
+              alt="image"
+              src="public/baseline-1500h.png"
+              class="journal-image47"
+            />
+            <img
+              alt="image"
+              src="public/baseline2-1500h.png"
+              class="journal-image48"
+            />
+            <img
+              alt="image"
+              src="public/baseline3-1500h.png"
+              class="journal-image49"
+            />
+            <h2 class="journal-text784">
+              <span>CPU Load Testing (stress-ng)</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/aaaaaaaaaaa-1500h.png"
+              class="journal-image50"
+            />
+            <span class="journal-text788">
+              <span>Load peak: 1.60</span>
+              <br />
+              <span>CPU% 200</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text794">
+              <span>
+                (I have increased the number of cores for the server in VBox
+                because the htop screen was getting stuck under the load and I
+                couldnt monitor the data)
+              </span>
+              <br />
+            </span>
+            <span class="journal-text797">
+              CPU workloads from stress-ng showed CPU utilisation that greatly
+              excedeed baseline levels, showing CPU-bound performance behaviour
+              and increased scheduler activity.
+            </span>
+            <h2 class="journal-text798">
+              <span>RAM Load Testing (stress-ng)</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/ram-1500h.png"
+              class="journal-image51"
+            />
+            <span class="journal-text802">
+              <span>Ram used peak: 1.5Gi</span>
+              <br />
+              <span>Swap: 0</span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text808">
+              <span>
+                Memory-intensive testing showed increased RAM consumption and no
+                swap activity compared to baseline, highlighting memory pressure
+                effects on system performance.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text812">Disk I/O Testing (fio)</h2>
+            <img
+              alt="image"
+              src="public/disk-1500h.png"
+              class="journal-image52"
+            />
+            <span class="journal-text813">
+              <span>Write throughput: 8576 wkB/s</span>
+              <br />
+              <span>%util: 37.70</span>
+              <br />
+            </span>
+            <span class="journal-text818">
+              <span>
+                Disk I/O testing using fio showed sustained write activity, with
+                greatly increased disk utilisation and I/O wait observed,
+                indicating storage throughput limits under write-heavy
+                workloads.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text822">
+              <span>Network Testing (iperf3)</span>
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/network2-1500h.png"
+              class="journal-image53"
+            />
+            <img
+              alt="image"
+              src="public/network3-1500h.png"
+              class="journal-image54"
+            />
+            <span class="journal-text826">
+              <span>Latency while running iperf3: 2.935ms</span>
+              <br />
+              <span>Throughput: 1.49Mb/s</span>
+              <br />
+            </span>
+            <span class="journal-text831">
+              <span>
+                The network performance testing showed high throughput over the
+                host-only network with minimal latency (but higher than
+                baseline), showing efficient virtual network communication.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text835">
+              <span>Server Application Testing (nginx)</span>
+              <br />
+              <br />
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/server-1500h.png"
+              class="journal-image55"
+            />
+            <span class="journal-text840">
+              <span>CPU usage: 8.7%</span>
+              <br />
+              <span>Response time per request 1.149ms</span>
+              <br />
+            </span>
+            <span class="journal-text845">
+              <span>
+                the Nginx load testing showed increased CPU and network usage
+                under concurrent HTTP requests, showing server responsiveness
+                and process scheduling behaviour.
+              </span>
+              <br />
+              <br />
+            </span>
+            <h2 class="journal-text849">
+              <span>Performance Data Table</span>
+              <br />
+              <span>&nbsp;</span>
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/tablee.drawio-1500h.png"
+              class="journal-image56"
+            />
+            <h2 class="journal-text854">
+              <span>Performance Data Visualisation</span>
+              <br />
+              <span>&nbsp;</span>
+              <br />
+            </h2>
+            <img
+              alt="image"
+              src="public/screenshot%202025-12-13%20193032-1500h.png"
+              class="journal-image57"
+            />
+            <img
+              alt="image"
+              src="public/cpu%20trend-1500h.png"
+              class="journal-image58"
+            />
+            <img
+              alt="image"
+              src="public/diskio-1500h.png"
+              class="journal-image59"
+            />
+            <span class="journal-text859">
+              <span>
+                During CPU-intensive testing with stress-ng, CPU utilisation
+                reached 200% on 4 cores, indicating CPU as a bottleneck. Memory
+                stress testing did not cause swapping, so RAM was not a limiting
+                factor. Disk writes with fio produced sustained 37% disk
+                utilisation, showing I/O-bound behaviour that could be a
+                bottleneck. Network throughput with iperf3 was not too high, so
+                the network was not a bottleneck.
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text863">
+              <span>
+                To fix the CPU bottleneck I have increased the number of cores
+                allocated to the server, this way to overall cpu performance
+                would be better as there would be more available cores to work
+                on other tasks and closed some background services that have no
+                use for me like&nbsp;cups,&nbsp;bluetooth and snapd. (initially
+                I had only 2 cores and when stress testing both cores the server
+                would just lag and not show me anything so I had to add more
+                cores to take screenshots, and now I added even more core to fix
+                any potential bottlenecks)
+              </span>
+              <br />
+              <br />
+            </span>
+            <img
+              src="public/bottle%20neeck%20cpu-1500h.png"
+              alt="image"
+              class="journal-image60"
+            />
+            <span class="journal-text867">
+              <span>
+                After adding more cores and disabling some background services
+                the CPU stress testing peaked at 104% only which is almost a
+                100% less than before the fix.
+              </span>
+              <br />
+              <br />
+            </span>
+            <span class="journal-text871">
+              <span>
+                To fix potential Disk I/O bottleneck I have increased the
+                storage allocated to the server VM and allocated more RAM as it
+                allows for larger caches, reducing disk reads.
+              </span>
+              <br />
+              <br />
+            </span>
+            <img
+              src="public/botlleneck%20disk%20io-1500h.png"
+              alt="image"
+              class="journal-image61"
+            />
+            <span class="journal-text875">
+              <span>
+                After adding a 2gb of ram and 5gb of starage to the VM the
+                maximum %util peaked at 30 which is 7% less than before the fix.
+              </span>
+              <br />
+            </span>
+            <scroll7-wrapper
+              class="scroll7-wrapper"
+              rootclassname="scroll7undefined"
+            >
+              <!--Scroll7 component-->
+              <div
+                id="scroll7"
+                class="scroll7-container scroll7root-class-name"
+              ></div>
+            </scroll7-wrapper>
+            <h1 class="journal-text878">
+              <span>Week 7</span>
+              <br />
+              <br />
+            </h1>
+            <h2 class="journal-text882">infrastructure security assessment</h2>
+            <span class="journal-text883">
+              <span>
+                My infrastructure security assesment&nbsp;evaluated the overall
+                security defence of my Server system, focusing on system
+                hardening, access control, and attack surface reduction. The
+                server was deployed as a headless system and administered
+                exclusively via SSH, enforcing command-line management and
+                minimising exposure to unnecessary services.
+              </span>
+              <br />
+            </span>
+            <h2 class="journal-text886">
+              <span>Lynis</span>
+              <br />
+            </h2>
+            <img
+              src="public/lynis-1500h.png"
+              alt="image"
+              class="journal-image62"
+            />
+            <span class="journal-text889">
+              I have performed an automated security audit using Lynis, which
+              assessed kernel parameters, user privileges, authentication
+              mechanisms, logging, and network configuration. The audit gave me
+              a 64 hardening score which is a typical score but is below the 70
+              industry standard. Lynis gave me no warnings but 49 minor
+              suggestions related to system hardening. Some of the uggestions
+              were: to set a password on GRUB boot loader, Configure minimum
+              password age and Harden the system by installing at least one
+              malware scanner. After applying selected remediation steps, the
+              system showed an improved hardening score of 67 which is much
+              closer to the industry standard, indicating measurable enhancement
+              of my security defence.
+            </span>
+            <img
+              src="public/lynis%20after-1500h.png"
+              alt="image"
+              class="journal-image63"
+            />
+            <h2 class="journal-text890">
+              <span>nmap</span>
+              <br />
+            </h2>
+            <span class="journal-text893">
+              Next I checked network exposure using nmap from the workstation
+              system. Firstly the scan showed that the SSH service on port 22
+              and the http service on port 80 was accessible as well on the
+              server. After some analysis I found out that port 80 is open
+              because nginx was installed for performance testing. The service
+              is restricted to the host-only network and does not expose the
+              system externally but just to make sure the system is secure I
+              disabled nginx as it is not used anymore. No additional open ports
+              or unnecessary network services were detected after validating the
+              security of the system.
+            </span>
+            <img
+              src="public/nmap%20(1)-1500h.png"
+              alt="image"
+              class="journal-image64"
+            />
+            <h2 class="journal-text894">SSH Security Verification</h2>
+            <span class="journal-text895">
+              I have double checked that password and root login are disabled in
+              sshd_config, reducing brute-force and credential-based attack
+              risks.
+            </span>
+            <img
+              src="public/sshd%20after%20change-1500h.png"
+              alt="image"
+              class="journal-image65"
+            />
+            <span class="journal-text896">
+              I tried to log in to a different user via SSH to test if these
+              changes in the ssh config affect the security and indeed I was
+              denied permission to connect If I dont have a key.
+            </span>
+            <img
+              src="public/ssh%20permission%20denied%20(1)-1500h.png"
+              alt="image"
+              class="journal-image66"
+            />
+            <h2 class="journal-text897">AppArmor</h2>
+            <span class="journal-text898">
+              To make sure that access controls are strengthened through the
+              implementation of mandatory access control I checked if AppArmor
+              is running and restricting apps that could potentially compromise
+              the security of the server.
+            </span>
+            <img
+              src="public/apparmoree%20(1)-1500h.png"
+              alt="image"
+              class="journal-image67"
+            />
+            <h2 class="journal-text899">Fail2Ban</h2>
+            <span class="journal-text900">
+              To also make sure that the SSH connection is secured I checked
+              if&nbsp;Fail2Ban had my SSH in jail to provide real-time
+              protection against repeated unauthorised SSH access attempts.
+            </span>
+            <img
+              src="public/failll%20(1)-1500h.png"
+              alt="image"
+              class="journal-image68"
+            />
+            <h2 class="journal-text901">Service Audit</h2>
+            <span class="journal-text902">
+              When listing the running services on the system, only essential
+              and trusted services such as SSH, The anti-virus, fail2ban,
+              networking and logging were running. No unnecessary services were
+              enabled, reducing system attack surface.
+            </span>
+            <img
+              src="public/states%20(1)-1500h.png"
+              alt="image"
+              class="journal-image69"
+            />
+            <h2 class="journal-text903">Remaining Risk Assessment</h2>
+            <span class="journal-text904">
+              <span>
+                Despite strong system hardening, extra risks remain. Zero-day
+                vulnerabilities in the Linux kernel or installed services such
+                as SSH and nginx cannot be fully mitigated through configuration
+                alone. Additionally, misconfiguration risks remain, particularly
+                if security controls are modified incorrectly during future
+                administration.
+              </span>
+              <br />
+              <br />
+              <span>
+                While AppArmor and Fail2Ban significantly reduce the risk of
+                compromise and brute-force attacks, they do not eliminate
+                insider threats or attacks using valid credentials. Performance
+                trade-offs were also observed, as security control introduced
+                some new processes such as the anti-virus; however, this impact
+                is acceptable within the tested environment.
+              </span>
+              <br />
+              <br />
+              <span>
+                Overall, the system has a balanced security posture appropriate
+                for a controlled server environment. Remaining risks are managed
+                through defence-in-depth, regular updates, and continuous
+                monitoring rather than complete elimination, reflecting
+                realistic operating system security practice.
+              </span>
+              <br />
+            </span>
+          </section>
+        </div>
+        <section
+          class="journal-thq-features-section-elm features-section"
+        ></section>
+        <div class="journal-container3">
+          <div class="journal-container4">
+            <script defer="" data-name="smooth-scroll">
+              document.addEventListener('DOMContentLoaded', function() {
+                (function(){
+                  const heroLinks = document.querySelectorAll('.hero-links a[href^="#"]')
+
+                  heroLinks.forEach((link) => {
+                    link.addEventListener("click", function (e) {
+                      e.preventDefault()
+                      const targetId = this.getAttribute("href")
+                      const targetElement = document.querySelector(targetId)
+
+                      if (targetElement) {
+                        targetElement.scrollIntoView({
+                          behavior: "smooth",
+                          block: "start",
+                        })
+                      }
+                    })
+                  })
+                })()
+              });
+            </script>
+          </div>
+        </div>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container1">
+            <footer class="footer-thq-footer-elm footer">
+              <div class="footer-wrapper">
+                <div class="footer-divider"></div>
+                <div class="footer-main">
+                  <div class="footer-brand-section">
+                    <div class="footer-logo">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M8 2v4m8-4v4"></path>
+                          <rect
+                            x="3"
+                            y="4"
+                            rx="2"
+                            width="18"
+                            height="18"
+                          ></rect>
+                          <path d="M3 10h18"></path>
+                        </g>
+                      </svg>
+                      <span class="footer-logo-text">
+                        Operating systems assignment
+                      </span>
+                    </div>
+                    <p class="section-content footer-tagline">
+                      <span>documenting work across the 7 weeks</span>
+                      <br />
+                      <span>Ion Vicol</span>
+                      <br />
+                    </p>
+                  </div>
+                  <div class="footer-nav-section">
+                    <div class="footer-nav-column">
+                      <h3 class="footer-nav-title">Navigation</h3>
+                      <ul class="footer-nav-list">
+                        <li>
+                          <a href="index.html">
+                            <div
+                              class="footer-thq-footer-link-elm1 footer-link"
+                            >
+                              <span>Home</span>
+                            </div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="journal.html">
+                            <div
+                              class="footer-thq-footer-link-elm2 footer-link"
+                            >
+                              <span>Journal</span>
+                            </div>
+                          </a>
+                        </li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="footer-divider"></div>
+              </div>
+            </footer>
+            <div class="footer-container2">
+              <div class="footer-container3">
+                <script defer="" data-name="footer-newsletter">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      const footerForm = document.querySelector(".footer-newsletter-form")
+                      const footerInput = document.getElementById("footer-email")
+
+                      if (footerForm) {
+                        footerForm.addEventListener(
+                          "invalid",
+                          (e) => {
+                            e.preventDefault()
+                            if (e.target === footerInput) {
+                              footerInput.focus()
+                            }
+                          },
+                          true
+                        )
+                      }
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+          </div>
+        </footer-wrapper>
+        <a href="https://play.teleporthq.io/signup">
+          <div aria-label="Sign up to TeleportHQ" class="journal-container5">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 19 21"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="journal-icon3"
+            >
+              <path
+                d="M9.1017 4.64355H2.17867C0.711684 4.64355 -0.477539 5.79975 -0.477539 7.22599V13.9567C-0.477539 15.3829 0.711684 16.5391 2.17867 16.5391H9.1017C10.5687 16.5391 11.7579 15.3829 11.7579 13.9567V7.22599C11.7579 5.79975 10.5687 4.64355 9.1017 4.64355Z"
+                fill="#B23ADE"
+              ></path>
+              <path
+                d="M10.9733 12.7878C14.4208 12.7878 17.2156 10.0706 17.2156 6.71886C17.2156 3.3671 14.4208 0.649963 10.9733 0.649963C7.52573 0.649963 4.73096 3.3671 4.73096 6.71886C4.73096 10.0706 7.52573 12.7878 10.9733 12.7878Z"
+                fill="#FF5C5C"
+              ></path>
+              <path
+                d="M17.7373 13.3654C19.1497 14.1588 19.1497 15.4634 17.7373 16.2493L10.0865 20.5387C8.67402 21.332 7.51855 20.6836 7.51855 19.0968V10.5141C7.51855 8.92916 8.67402 8.2807 10.0865 9.07221L17.7373 13.3654Z"
+                fill="#2874DE"
+              ></path>
+            </svg>
+            <span class="journal-text913">Built in TeleportHQ</span>
+          </div>
+        </a>
+      </div>
+      <link
+        rel="canonical"
+        href="https://cloudy-buttery-kookabura-eiffab.teleporthq.app/journal"
+      />
+    </div>
+  </body>
+</html>

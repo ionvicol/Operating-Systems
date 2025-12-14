@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://cloudy-buttery-kookabura-eiffab.teleporthq.app/sitemap.xml
